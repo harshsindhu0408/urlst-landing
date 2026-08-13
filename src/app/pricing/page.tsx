@@ -25,7 +25,9 @@ export default function PricingPage() {
                 <span className="text-5xl font-extrabold">$0</span>
                 <span className="text-muted-foreground">/month</span>
               </div>
-              <Button variant="outline" className="w-full mb-8" size="lg">Get Started</Button>
+              <a href={`${process.env.NEXT_PUBLIC_APP_URL || 'https://app.urlst.in'}/login`} className="block w-full mb-8">
+                <Button variant="outline" className="w-full" size="lg">Get Started</Button>
+              </a>
               <ul className="space-y-4 text-sm">
                 <li className="flex items-center gap-3"><Check className="w-4 h-4 text-primary" /> 1,000 active links</li>
                 <li className="flex items-center gap-3"><Check className="w-4 h-4 text-primary" /> 10,000 tracked clicks / mo</li>
@@ -46,7 +48,9 @@ export default function PricingPage() {
                 <span className="text-5xl font-extrabold">$29</span>
                 <span className="text-muted-foreground">/month</span>
               </div>
-              <Button className="w-full mb-8" size="lg">Start Free Trial</Button>
+              <a href={`${process.env.NEXT_PUBLIC_APP_URL || 'https://app.urlst.in'}/login`} className="block w-full mb-8">
+                <Button className="w-full" size="lg">Start Free Trial</Button>
+              </a>
               <ul className="space-y-4 text-sm">
                 <li className="flex items-center gap-3"><Check className="w-4 h-4 text-primary" /> 50,000 active links</li>
                 <li className="flex items-center gap-3"><Check className="w-4 h-4 text-primary" /> 500,000 tracked clicks / mo</li>

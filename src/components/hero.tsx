@@ -116,72 +116,72 @@ export function Hero() {
                 </div>
 
                 {/* Claim / Features Row */}
-<div className="relative overflow-hidden rounded-3xl border border-border bg-background p-6 shadow-sm ring-1 ring-black/5 dark:ring-white/5 transition-all">
-  <div className="absolute inset-x-0 -top-px h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent" />
-  
-  <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between relative z-10 w-full">
-    
-    {/* Content */}
-    <div className="min-w-0 flex-1">
-      <div className="flex items-center gap-4">
-        <div className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-primary/10 border border-primary/20 text-primary shadow-inner">
-          <Lock className="size-5" />
-        </div>
+                <div className="relative overflow-hidden rounded-3xl border border-border bg-background p-6 shadow-sm ring-1 ring-black/5 dark:ring-white/5 transition-all">
+                  <div className="absolute inset-x-0 -top-px h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent" />
+                  
+                  <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between relative z-10 w-full">
+                    
+                    {/* Content */}
+                    <div className="min-w-0 flex-1">
+                      <div className="flex items-center gap-4">
+                        <div className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-primary/10 border border-primary/20 text-primary shadow-inner">
+                          <Lock className="size-5" />
+                        </div>
 
-        <div>
-          <h4 className="text-base font-semibold tracking-tight text-foreground">
-            Claim and protect your link
-          </h4>
+                        <div>
+                          <h4 className="text-base font-semibold tracking-tight text-foreground">
+                            Claim and protect your link
+                          </h4>
 
-          <p className="mt-1 text-sm text-muted-foreground">
-            Create a free account to permanently reserve this link and unlock its dashboard.
-          </p>
-        </div>
-      </div>
+                          <p className="mt-1 text-sm text-muted-foreground">
+                            Create a free account to permanently reserve this link and unlock its dashboard.
+                          </p>
+                        </div>
+                      </div>
 
-      {/* Benefits */}
-      <div className="mt-5 flex flex-wrap items-center gap-2 pl-0 sm:pl-16">
-        <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-muted/60 border border-border/60 text-[13px] font-medium text-foreground transition-colors hover:bg-muted">
-          <BarChart3 className="size-3.5 text-blue-500" />
-          Real-time analytics
-        </div>
+                      {/* Benefits */}
+                      <div className="mt-5 flex flex-wrap items-center gap-2 pl-0 sm:pl-16">
+                        <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-muted/60 border border-border/60 text-[13px] font-medium text-foreground transition-colors hover:bg-muted">
+                          <BarChart3 className="size-3.5 text-blue-500" />
+                          Real-time analytics
+                        </div>
 
-        <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-muted/60 border border-border/60 text-[13px] font-medium text-foreground transition-colors hover:bg-muted">
-          <Globe className="size-3.5 text-green-500" />
-          Geolocations
-        </div>
+                        <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-muted/60 border border-border/60 text-[13px] font-medium text-foreground transition-colors hover:bg-muted">
+                          <Globe className="size-3.5 text-green-500" />
+                          Geolocations
+                        </div>
 
-        <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-muted/60 border border-border/60 text-[13px] font-medium text-foreground transition-colors hover:bg-muted">
-          <QrCode className="size-3.5 text-purple-500" />
-          Custom QR codes
-        </div>
+                        <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-muted/60 border border-border/60 text-[13px] font-medium text-foreground transition-colors hover:bg-muted">
+                          <QrCode className="size-3.5 text-purple-500" />
+                          Custom QR codes
+                        </div>
 
-        <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-muted/60 border border-border/60 text-[13px] font-medium text-foreground transition-colors hover:bg-muted">
-          <Settings className="size-3.5 text-orange-500" />
-          Link management
-        </div>
-      </div>
-    </div>
+                        <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-muted/60 border border-border/60 text-[13px] font-medium text-foreground transition-colors hover:bg-muted">
+                          <Settings className="size-3.5 text-orange-500" />
+                          Link management
+                        </div>
+                      </div>
+                    </div>
 
-    {/* CTA */}
-    <div className="shrink-0 w-full lg:w-auto lg:border-l lg:border-border lg:pl-8">
-      <Button
-        size="lg"
-        className="h-12 w-full !rounded-xl px-8 shadow-md lg:w-auto hover:bg-primary/90 transition-all font-semibold"
-        asChild
-      >
-        <Link
-          href={`/signup${claimToken ? `?claimToken=${claimToken}` : ''}`}
-          className="flex items-center justify-center gap-2"
-        >
-          Create account
-          <ArrowRight className="size-4" />
-        </Link>
-      </Button>
-    </div>
+                    {/* CTA */}
+                    <div className="shrink-0 w-full lg:w-auto lg:border-l lg:border-border lg:pl-8">
+                      <Button
+                        size="lg"
+                        className="h-12 w-full !rounded-xl px-8 shadow-md lg:w-auto hover:bg-primary/90 transition-all font-semibold"
+                        asChild
+                      >
+                        <a
+                          href={`${process.env.NEXT_PUBLIC_APP_URL || 'https://app.urlst.in'}/login${claimToken ? `?claimToken=${claimToken}` : ''}`}
+                          className="flex items-center justify-center gap-2"
+                        >
+                          Create account
+                          <ArrowRight className="size-4" />
+                        </a>
+                      </Button>
+                    </div>
 
-  </div>
-</div>
+                  </div>
+                </div>
 
                 <div className="text-center pt-1">
                   <button onClick={() => { setShortenedUrl(""); setUrl(""); setError(""); }} className="text-sm font-medium text-muted-foreground cursor-pointer hover:text-primary transition-colors underline-offset-4 hover:underline">

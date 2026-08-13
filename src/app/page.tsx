@@ -34,10 +34,12 @@ export default function Home() {
             <p className="text-xl md:text-2xl text-blue-100 mb-10 max-w-2xl mx-auto leading-relaxed">
               Create, manage and measure every link with URLST.
             </p>
-            <Button size="lg" className="bg-white !text-blue-600 hover:bg-blue-50 text-lg h-14 px-8 !rounded-full gap-2 group cursor-pointer border-0 shadow-xl">
-              Get Started Free
-              <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
-            </Button>
+            <a href={`${process.env.NEXT_PUBLIC_APP_URL || 'https://app.urlst.in'}/login`}>
+              <Button size="lg" className="bg-white !text-blue-600 hover:bg-blue-50 text-lg h-14 px-8 !rounded-full gap-2 group cursor-pointer border-0 shadow-xl">
+                Get Started Free
+                <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
+              </Button>
+            </a>
             <div className="mt-12 font-mono text-blue-200/60 text-lg">
               urst.in
             </div>

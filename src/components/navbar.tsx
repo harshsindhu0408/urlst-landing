@@ -52,8 +52,8 @@ export function Navbar() {
                 </div>
               </button>
             )}
-            <Link href="/login" className="text-sm font-medium text-foreground hover:text-primary transition-colors">Sign in</Link>
-            <Button className="cursor-pointer">Get Started Free</Button>
+            <a href={`${process.env.NEXT_PUBLIC_APP_URL || 'https://app.urlst.in'}/login`} className="text-sm font-medium text-foreground hover:text-primary transition-colors">Sign in</a>
+            <a href={`${process.env.NEXT_PUBLIC_APP_URL || 'https://app.urlst.in'}/login`}><Button className="cursor-pointer">Get Started Free</Button></a>
           </div>
 
           {/* Mobile Toggle */}
@@ -83,8 +83,8 @@ export function Navbar() {
             <Link href="/developers" onClick={() => setMobileMenuOpen(false)} className="block py-2 text-sm font-medium">Developers</Link>
             <Link href="/pricing" onClick={() => setMobileMenuOpen(false)} className="block py-2 text-sm font-medium">Pricing</Link>
             <div className="h-px bg-border my-2"></div>
-            <Link href="/login" className="block py-2 text-sm font-medium">Sign in</Link>
-            <Button className="w-full mt-2">Get Started Free</Button>
+            <a href={`${process.env.NEXT_PUBLIC_APP_URL || 'https://app.urlst.in'}/login`} className="block py-2 text-sm font-medium">Sign in</a>
+            <a href={`${process.env.NEXT_PUBLIC_APP_URL || 'https://app.urlst.in'}/login`} className="block w-full mt-2"><Button className="w-full">Get Started Free</Button></a>
           </div>
         )}
       </div>
